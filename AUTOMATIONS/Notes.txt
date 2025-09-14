@@ -1,0 +1,70 @@
+PIP  :- pip install packages
+
+sklearn library for ml created by google
+
+
+C:\Users\premc\Desktop\PY_ML_GENAI_MI\AUTOMATIONS>pip show schedule
+Name: schedule
+Version: 1.2.2
+Summary: Job scheduling for humans.
+Home-page: https://github.com/dbader/schedule
+Author: Daniel Bader
+Author-email: mail@dbader.org
+License: MIT License
+Location: C:\Users\premc\AppData\Local\Programs\Python\Python312\Lib\site-packages
+Requires:
+Required-by:
+
+
+scheduling is of 2 types 
+1. microproceser scheduling(server side backend)
+2. human scheduling
+
+print(datetime.datetime.now()) # normal time and date
+print(time.time())  # timestamp
+
+schedule.every(20).seconds.do(MySchedule) it registers to os do this task
+
+they are canonical function calls
+
+x :- EXCLUSIVE OPEN if file is present then "file exits exception"
+     if not present then it will create
+
+w :- if file is present then write in file
+     if not present then it will create and write      
+
+
+
+ret = os.path.exists(file_name)
+
+"." current directory
+".." parent directory
+
+current directory :- the directory in which our program is there, where u use "."
+
+parent directory:- where our file resides, where u use ".."
+
+in windows fd == handle
+in linux fd == file descriptor
+
+ret = os.path.exists(file_name)
+ret = os.path.isabs(DirName)
+new_path = os.path.abspath(DirName)
+
+
+pot is a storage
+glass is buffer
+buffer :- temp storage area
+
+timestamp = time.ctime()
+Sun Jun  8 18:45:03 2025
+
+---------------------------------------------------
+
+psutil library for info regarding running process
+i.e is related to server side scheduling
+it focus on running processes
+
+psutil takes a screenshot of running process
+and do required things on that screenshot
+

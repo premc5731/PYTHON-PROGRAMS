@@ -1,0 +1,629 @@
+--------------------------------------------------------------------------------
+		Marvellous Infosystems Process Log 
+		Log file is created at : Sun Jun 15 20:17:26 2025
+--------------------------------------------------------------------------------{'username': 'NT AUTHORITY\\SYSTEM', 'pid': 0, 'name': 'System Idle Process', 'vms': 0.05859375} 
+
+{'username': 'NT AUTHORITY\\SYSTEM', 'pid': 4, 'name': 'System', 'vms': 0.08203125} 
+
+{'username': None, 'pid': 140, 'name': '', 'vms': 0.16796875} 
+
+{'username': None, 'pid': 184, 'name': 'Registry', 'vms': 14.265625} 
+
+{'username': None, 'pid': 288, 'name': 'svchost.exe', 'vms': 11.10546875} 
+
+{'username': None, 'pid': 704, 'name': 'smss.exe', 'vms': 1.16796875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 808, 'name': 'chrome.exe', 'vms': 66.88671875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 864, 'name': 'ShellExperienceHost.exe', 'vms': 27.6640625} 
+
+{'username': None, 'pid': 1028, 'name': 'csrss.exe', 'vms': 2.4765625} 
+
+{'username': None, 'pid': 1108, 'name': 'WUDFHost.exe', 'vms': 7.64453125} 
+
+{'username': None, 'pid': 1116, 'name': 'wininit.exe', 'vms': 1.49609375} 
+
+{'username': None, 'pid': 1124, 'name': 'csrss.exe', 'vms': 3.1796875} 
+
+{'username': None, 'pid': 1192, 'name': 'services.exe', 'vms': 7.390625} 
+
+{'username': None, 'pid': 1200, 'name': 'LsaIso.exe', 'vms': 1.24609375} 
+
+{'username': None, 'pid': 1248, 'name': 'winlogon.exe', 'vms': 2.75} 
+
+{'username': None, 'pid': 1292, 'name': 'lsass.exe', 'vms': 14.0546875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 1312, 'name': 'svchost.exe', 'vms': 13.140625} 
+
+{'username': None, 'pid': 1432, 'name': 'svchost.exe', 'vms': 18.34375} 
+
+{'username': None, 'pid': 1460, 'name': 'fontdrvhost.exe', 'vms': 1.90234375} 
+
+{'username': None, 'pid': 1468, 'name': 'fontdrvhost.exe', 'vms': 4.4921875} 
+
+{'username': None, 'pid': 1576, 'name': 'svchost.exe', 'vms': 12.609375} 
+
+{'username': None, 'pid': 1604, 'name': 'LenovoVantage-(SmartDisplayAddin).exe', 'vms': 35.3515625} 
+
+{'username': None, 'pid': 1620, 'name': 'svchost.exe', 'vms': 2.95703125} 
+
+{'username': None, 'pid': 1652, 'name': 'WUDFHost.exe', 'vms': 5.421875} 
+
+{'username': None, 'pid': 1712, 'name': 'svchost.exe', 'vms': 1.984375} 
+
+{'username': None, 'pid': 1768, 'name': 'dwm.exe', 'vms': 215.125} 
+
+{'username': None, 'pid': 1804, 'name': 'svchost.exe', 'vms': 1.6640625} 
+
+{'username': None, 'pid': 1856, 'name': 'svchost.exe', 'vms': 2.078125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 1868, 'name': 'RuntimeBroker.exe', 'vms': 5.62109375} 
+
+{'username': None, 'pid': 2052, 'name': 'svchost.exe', 'vms': 2.46875} 
+
+{'username': None, 'pid': 2068, 'name': 'svchost.exe', 'vms': 2.28515625} 
+
+{'username': None, 'pid': 2084, 'name': 'svchost.exe', 'vms': 1.3671875} 
+
+{'username': None, 'pid': 2112, 'name': 'svchost.exe', 'vms': 8.52734375} 
+
+{'username': None, 'pid': 2216, 'name': 'svchost.exe', 'vms': 1.44921875} 
+
+{'username': None, 'pid': 2272, 'name': 'svchost.exe', 'vms': 4.06640625} 
+
+{'username': None, 'pid': 2288, 'name': 'svchost.exe', 'vms': 3.27734375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 2312, 'name': 'RuntimeBroker.exe', 'vms': 10.09375} 
+
+{'username': None, 'pid': 2320, 'name': 'WUDFHost.exe', 'vms': 1.59375} 
+
+{'username': None, 'pid': 2336, 'name': 'svchost.exe', 'vms': 3.1953125} 
+
+{'username': None, 'pid': 2356, 'name': 'svchost.exe', 'vms': 2.40625} 
+
+{'username': None, 'pid': 2400, 'name': 'svchost.exe', 'vms': 2.71484375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 2408, 'name': 'dllhost.exe', 'vms': 1.52734375} 
+
+{'username': None, 'pid': 2420, 'name': 'FileSyncHelper.exe', 'vms': 7.078125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 2512, 'name': 'LenovoVantage-(GenericMessagingAddin).exe', 'vms': 42.06640625} 
+
+{'username': None, 'pid': 2528, 'name': 'IntelCpHDCPSvc.exe', 'vms': 1.27734375} 
+
+{'username': None, 'pid': 2556, 'name': 'svchost.exe', 'vms': 3.06640625} 
+
+{'username': None, 'pid': 2580, 'name': 'svchost.exe', 'vms': 8.46875} 
+
+{'username': None, 'pid': 2600, 'name': 'svchost.exe', 'vms': 2.078125} 
+
+{'username': None, 'pid': 2648, 'name': 'svchost.exe', 'vms': 2.70703125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 2696, 'name': 'conhost.exe', 'vms': 1.375} 
+
+{'username': None, 'pid': 2732, 'name': 'WUDFHost.exe', 'vms': 1.67578125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 2744, 'name': 'chrome.exe', 'vms': 144.14453125} 
+
+{'username': None, 'pid': 2924, 'name': 'svchost.exe', 'vms': 2.44921875} 
+
+{'username': None, 'pid': 3004, 'name': 'svchost.exe', 'vms': 3.05859375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 3116, 'name': 'backgroundTaskHost.exe', 'vms': 17.8671875} 
+
+{'username': None, 'pid': 3144, 'name': 'igfxCUIServiceN.exe', 'vms': 2.58203125} 
+
+{'username': None, 'pid': 3164, 'name': 'svchost.exe', 'vms': 3.54296875} 
+
+{'username': None, 'pid': 3180, 'name': 'svchost.exe', 'vms': 18.83984375} 
+
+{'username': None, 'pid': 3196, 'name': 'svchost.exe', 'vms': 6.6171875} 
+
+{'username': None, 'pid': 3220, 'name': 'WUDFHost.exe', 'vms': 12.08203125} 
+
+{'username': None, 'pid': 3292, 'name': 'svchost.exe', 'vms': 4.03125} 
+
+{'username': None, 'pid': 3368, 'name': 'svchost.exe', 'vms': 3.42578125} 
+
+{'username': None, 'pid': 3376, 'name': 'svchost.exe', 'vms': 1.4296875} 
+
+{'username': None, 'pid': 3500, 'name': 'WmiApSrv.exe', 'vms': 1.96484375} 
+
+{'username': None, 'pid': 3544, 'name': 'svchost.exe', 'vms': 3.44921875} 
+
+{'username': None, 'pid': 3572, 'name': 'MemCompression', 'vms': 4.96484375} 
+
+{'username': None, 'pid': 3708, 'name': 'svchost.exe', 'vms': 1.63671875} 
+
+{'username': None, 'pid': 3720, 'name': 'svchost.exe', 'vms': 3.2734375} 
+
+{'username': None, 'pid': 3728, 'name': 'LMS.exe', 'vms': 3.06640625} 
+
+{'username': None, 'pid': 3740, 'name': 'svchost.exe', 'vms': 4.3203125} 
+
+{'username': None, 'pid': 3780, 'name': 'servicehost.exe', 'vms': 26.18359375} 
+
+{'username': None, 'pid': 3792, 'name': 'mfemms.exe', 'vms': 9.9140625} 
+
+{'username': None, 'pid': 3812, 'name': 'svchost.exe', 'vms': 1.67578125} 
+
+{'username': None, 'pid': 3852, 'name': 'svchost.exe', 'vms': 7.296875} 
+
+{'username': None, 'pid': 3904, 'name': 'svchost.exe', 'vms': 12.42578125} 
+
+{'username': None, 'pid': 3968, 'name': 'svchost.exe', 'vms': 1.8125} 
+
+{'username': None, 'pid': 3976, 'name': 'svchost.exe', 'vms': 28.30078125} 
+
+{'username': None, 'pid': 4068, 'name': 'svchost.exe', 'vms': 14.78125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 4088, 'name': 'Code.exe', 'vms': 10.55078125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 4100, 'name': 'chrome.exe', 'vms': 276.1640625} 
+
+{'username': None, 'pid': 4168, 'name': 'svchost.exe', 'vms': 3.5859375} 
+
+{'username': None, 'pid': 4276, 'name': 'spoolsv.exe', 'vms': 5.8828125} 
+
+{'username': None, 'pid': 4344, 'name': 'svchost.exe', 'vms': 1.37109375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 4408, 'name': 'chrome.exe', 'vms': 146.56640625} 
+
+{'username': None, 'pid': 4544, 'name': 'svchost.exe', 'vms': 1.890625} 
+
+{'username': None, 'pid': 4584, 'name': 'armsvc.exe', 'vms': 1.75} 
+
+{'username': None, 'pid': 4592, 'name': 'AdobeUpdateService.exe', 'vms': 2.203125} 
+
+{'username': None, 'pid': 4608, 'name': 'svchost.exe', 'vms': 8.328125} 
+
+{'username': None, 'pid': 4616, 'name': 'svchost.exe', 'vms': 26.6953125} 
+
+{'username': None, 'pid': 4628, 'name': 'OfficeClickToRun.exe', 'vms': 30.76171875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 4640, 'name': 'sihost.exe', 'vms': 8.37890625} 
+
+{'username': None, 'pid': 4660, 'name': 'DAX3API.exe', 'vms': 8.31640625} 
+
+{'username': None, 'pid': 4696, 'name': 'svchost.exe', 'vms': 44.26171875} 
+
+{'username': None, 'pid': 4708, 'name': 'FMService64.exe', 'vms': 2.4453125} 
+
+{'username': None, 'pid': 4716, 'name': 'AGMService.exe', 'vms': 6.78515625} 
+
+{'username': None, 'pid': 4728, 'name': 'svchost.exe', 'vms': 2.10546875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 4748, 'name': 'ModuleCoreService.exe', 'vms': 15.0} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 4768, 'name': 'igfxEMN.exe', 'vms': 4.01953125} 
+
+{'username': None, 'pid': 4776, 'name': 'esif_uf.exe', 'vms': 1.98828125} 
+
+{'username': None, 'pid': 4812, 'name': 'OneApp.IGCC.WinService.exe', 'vms': 38.23828125} 
+
+{'username': None, 'pid': 4828, 'name': 'Lenovo.Modern.ImController.exe', 'vms': 38.10546875} 
+
+{'username': None, 'pid': 4836, 'name': 'svchost.exe', 'vms': 2.76171875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 4884, 'name': 'chrome.exe', 'vms': 133.921875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 4916, 'name': 'svchost.exe', 'vms': 7.61328125} 
+
+{'username': None, 'pid': 4952, 'name': 'MpDefenderCoreService.exe', 'vms': 10.1484375} 
+
+{'username': None, 'pid': 4964, 'name': 'svchost.exe', 'vms': 3.0078125} 
+
+{'username': None, 'pid': 4980, 'name': 'IntelAudioService.exe', 'vms': 44.5625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 5000, 'name': 'svchost.exe', 'vms': 2.984375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 5016, 'name': 'chrome.exe', 'vms': 103.40625} 
+
+{'username': None, 'pid': 5024, 'name': 'LenovoUtilityService.exe', 'vms': 22.1171875} 
+
+{'username': None, 'pid': 5040, 'name': 'LenovoVantageService.exe', 'vms': 57.390625} 
+
+{'username': None, 'pid': 5052, 'name': 'svchost.exe', 'vms': 2.359375} 
+
+{'username': None, 'pid': 5076, 'name': 'LNBITSSvc.exe', 'vms': 12.44140625} 
+
+{'username': None, 'pid': 5112, 'name': 'VoiceAssistantService.exe', 'vms': 33.3828125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 5248, 'name': 'svchost.exe', 'vms': 1.2421875} 
+
+{'username': None, 'pid': 5268, 'name': 'MonectServerService.exe', 'vms': 5.1640625} 
+
+{'username': None, 'pid': 5296, 'name': 'mongod.exe', 'vms': 402.7578125} 
+
+{'username': None, 'pid': 5320, 'name': 'mysqld.exe', 'vms': 33.10546875} 
+
+{'username': None, 'pid': 5332, 'name': 'ModuleCoreService.exe', 'vms': 7.44921875} 
+
+{'username': None, 'pid': 5352, 'name': 'AppProvisioningPlugin.exe', 'vms': 42.54296875} 
+
+{'username': None, 'pid': 5540, 'name': 'PEFService.exe', 'vms': 19.07421875} 
+
+{'username': None, 'pid': 5576, 'name': 'RstMwService.exe', 'vms': 2.0703125} 
+
+{'username': None, 'pid': 5584, 'name': 'RtkAudUService64.exe', 'vms': 4.78125} 
+
+{'username': None, 'pid': 5596, 'name': 'SessionService.exe', 'vms': 0.73828125} 
+
+{'username': None, 'pid': 5628, 'name': 'svchost.exe', 'vms': 2.234375} 
+
+{'username': None, 'pid': 5660, 'name': 'svchost.exe', 'vms': 1.421875} 
+
+{'username': None, 'pid': 5668, 'name': 'UDClientService.exe', 'vms': 65.10546875} 
+
+{'username': None, 'pid': 5700, 'name': 'conhost.exe', 'vms': 1.62109375} 
+
+{'username': None, 'pid': 5708, 'name': 'MsMpEng.exe', 'vms': 365.9765625} 
+
+{'username': None, 'pid': 5852, 'name': 'svchost.exe', 'vms': 1.8203125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 5860, 'name': 'Code.exe', 'vms': 116.57421875} 
+
+{'username': None, 'pid': 5864, 'name': 'svchost.exe', 'vms': 14.52734375} 
+
+{'username': None, 'pid': 5872, 'name': 'WMIRegistrationService.exe', 'vms': 2.98828125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 5888, 'name': 'chrome.exe', 'vms': 80.6640625} 
+
+{'username': None, 'pid': 5908, 'name': 'svchost.exe', 'vms': 5.46875} 
+
+{'username': None, 'pid': 6032, 'name': 'wslservice.exe', 'vms': 6.66015625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 6100, 'name': 'chrome.exe', 'vms': 11.48828125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 6200, 'name': 'FnHotkeyUtility.exe', 'vms': 43.6953125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 6476, 'name': 'conhost.exe', 'vms': 1.453125} 
+
+{'username': None, 'pid': 6600, 'name': 'mysqld.exe', 'vms': 579.80859375} 
+
+{'username': None, 'pid': 6624, 'name': 'svchost.exe', 'vms': 2.1796875} 
+
+{'username': None, 'pid': 6640, 'name': 'svchost.exe', 'vms': 2.48828125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 6708, 'name': 'chrome.exe', 'vms': 28.66796875} 
+
+{'username': None, 'pid': 6728, 'name': 'jhi_service.exe', 'vms': 1.35546875} 
+
+{'username': None, 'pid': 6840, 'name': 'svchost.exe', 'vms': 1.63671875} 
+
+{'username': None, 'pid': 6872, 'name': 'svchost.exe', 'vms': 60.58203125} 
+
+{'username': None, 'pid': 6892, 'name': 'conhost.exe', 'vms': 1.5625} 
+
+{'username': None, 'pid': 7032, 'name': 'DAX3API.exe', 'vms': 3.11328125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 7360, 'name': 'RtkAudUService64.exe', 'vms': 4.8671875} 
+
+{'username': None, 'pid': 7396, 'name': 'NgcIso.exe', 'vms': 1.296875} 
+
+{'username': None, 'pid': 7496, 'name': 'svchost.exe', 'vms': 2.6328125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 7604, 'name': 'Code.exe', 'vms': 55.78125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 7608, 'name': 'Code.exe', 'vms': 88.72265625} 
+
+{'username': None, 'pid': 7644, 'name': 'wlanext.exe', 'vms': 1.72265625} 
+
+{'username': None, 'pid': 7812, 'name': 'MMSSHOST.exe', 'vms': 73.15234375} 
+
+{'username': None, 'pid': 8140, 'name': 'mfevtps.exe', 'vms': 7.26171875} 
+
+{'username': None, 'pid': 8320, 'name': 'ProtectedModuleHost.exe', 'vms': 5.18359375} 
+
+{'username': None, 'pid': 8556, 'name': 'WmiPrvSE.exe', 'vms': 6.37109375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 8596, 'name': 'uihost.exe', 'vms': 11.62890625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 8692, 'name': 'conhost.exe', 'vms': 1.5} 
+
+{'username': None, 'pid': 8828, 'name': 'mcapexe.exe', 'vms': 3.12109375} 
+
+{'username': None, 'pid': 8968, 'name': 'unsecapp.exe', 'vms': 8.1484375} 
+
+{'username': None, 'pid': 8996, 'name': 'McCSPServiceHost.exe', 'vms': 10.41015625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 9052, 'name': 'chrome.exe', 'vms': 147.3046875} 
+
+{'username': None, 'pid': 9336, 'name': 'svchost.exe', 'vms': 1.73046875} 
+
+{'username': None, 'pid': 9504, 'name': 'ModuleCoreService.exe', 'vms': 42.25} 
+
+{'username': None, 'pid': 9532, 'name': 'svchost.exe', 'vms': 3.94140625} 
+
+{'username': None, 'pid': 9552, 'name': 'conhost.exe', 'vms': 1.10546875} 
+
+{'username': None, 'pid': 9564, 'name': 'MfeAVSvc.exe', 'vms': 134.91015625} 
+
+{'username': None, 'pid': 9624, 'name': 'MonectServer.exe', 'vms': 1.6875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 9712, 'name': 'chrome.exe', 'vms': 17.20703125} 
+
+{'username': None, 'pid': 9796, 'name': 'svchost.exe', 'vms': 4.34765625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 9828, 'name': 'Code.exe', 'vms': 121.578125} 
+
+{'username': None, 'pid': 9972, 'name': 'svchost.exe', 'vms': 3.6796875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 10000, 'name': 'conhost.exe', 'vms': 1.15625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 10072, 'name': 'AutoModeDetect.exe', 'vms': 3.09375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 10136, 'name': 'powershell.exe', 'vms': 69.9375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 10176, 'name': 'SystemSettings.exe', 'vms': 91.8359375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 10192, 'name': 'Code.exe', 'vms': 142.484375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 10228, 'name': 'conhost.exe', 'vms': 1.5625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 10332, 'name': 'unsecapp.exe', 'vms': 1.53515625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 10444, 'name': 'conhost.exe', 'vms': 1.140625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 10516, 'name': 'SystemSettingsAdminFlows.exe', 'vms': 2.84765625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 10708, 'name': 'chrome.exe', 'vms': 8.48046875} 
+
+{'username': None, 'pid': 10784, 'name': 'mcshield.exe', 'vms': 33.15625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 10852, 'name': 'ApplicationFrameHost.exe', 'vms': 42.84375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 10876, 'name': 'chrome.exe', 'vms': 45.73046875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 11060, 'name': 'svchost.exe', 'vms': 2.81640625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 11108, 'name': 'LockApp.exe', 'vms': 24.1171875} 
+
+{'username': None, 'pid': 11132, 'name': 'svchost.exe', 'vms': 4.0625} 
+
+{'username': None, 'pid': 11360, 'name': 'svchost.exe', 'vms': 4.2265625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 11408, 'name': 'taskhostw.exe', 'vms': 6.83984375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 11464, 'name': 'msedgewebview2.exe', 'vms': 8.96484375} 
+
+{'username': None, 'pid': 11544, 'name': 'svchost.exe', 'vms': 43.85546875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 11600, 'name': 'Code.exe', 'vms': 1154.2421875} 
+
+{'username': None, 'pid': 11684, 'name': 'svchost.exe', 'vms': 2.359375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 11760, 'name': 'explorer.exe', 'vms': 470.08984375} 
+
+{'username': None, 'pid': 11912, 'name': 'SecurityHealthService.exe', 'vms': 7.66796875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 11916, 'name': 'WindowsTerminal.exe', 'vms': 124.99609375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 11944, 'name': 'chrome.exe', 'vms': 2.3671875} 
+
+{'username': None, 'pid': 11972, 'name': 'svchost.exe', 'vms': 6.0859375} 
+
+{'username': None, 'pid': 12004, 'name': 'svchost.exe', 'vms': 2.70703125} 
+
+{'username': None, 'pid': 12156, 'name': 'AggregatorHost.exe', 'vms': 6.20703125} 
+
+{'username': None, 'pid': 12164, 'name': 'svchost.exe', 'vms': 3.2265625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 12368, 'name': 'msedgewebview2.exe', 'vms': 108.6953125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 12380, 'name': 'svchost.exe', 'vms': 10.7265625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 12444, 'name': 'FileCoAuth.exe', 'vms': 9.51171875} 
+
+{'username': None, 'pid': 12496, 'name': 'svchost.exe', 'vms': 10.375} 
+
+{'username': None, 'pid': 12560, 'name': 'svchost.exe', 'vms': 1.83984375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 12672, 'name': 'Code.exe', 'vms': 139.44140625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 12732, 'name': 'RuntimeBroker.exe', 'vms': 3.00390625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 12892, 'name': 'chrome.exe', 'vms': 509.6796875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 13040, 'name': 'OneDrive.exe', 'vms': 115.57421875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 13044, 'name': 'FnHotkeyCapsLKNumLK.exe', 'vms': 21.05859375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 13140, 'name': 'SystemSettingsAdminFlows.exe', 'vms': 2.87109375} 
+
+{'username': None, 'pid': 13160, 'name': 'svchost.exe', 'vms': 1.2578125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 13316, 'name': 'unsecapp.exe', 'vms': 1.6328125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 13340, 'name': 'powershell.exe', 'vms': 80.0546875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 13352, 'name': 'WidgetService.exe', 'vms': 4.58203125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 13548, 'name': 'StartMenuExperienceHost.exe', 'vms': 72.765625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 13556, 'name': 'SearchHost.exe', 'vms': 58.06640625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 13608, 'name': 'Code.exe', 'vms': 116.81640625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 13636, 'name': 'Code.exe', 'vms': 17.94921875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 13732, 'name': 'Code.exe', 'vms': 90.7109375} 
+
+{'username': None, 'pid': 13740, 'name': 'svchost.exe', 'vms': 2.72265625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 13776, 'name': 'RuntimeBroker.exe', 'vms': 27.54296875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 13820, 'name': 'svchost.exe', 'vms': 3.55859375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 13856, 'name': 'dllhost.exe', 'vms': 1.7265625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 13876, 'name': 'Code.exe', 'vms': 240.78125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 13888, 'name': 'conhost.exe', 'vms': 1.4140625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 13904, 'name': 'RuntimeBroker.exe', 'vms': 21.015625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 13976, 'name': 'chrome.exe', 'vms': 84.70703125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 14008, 'name': 'Widgets.exe', 'vms': 11.54296875} 
+
+{'username': None, 'pid': 14188, 'name': 'svchost.exe', 'vms': 1.8359375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 14280, 'name': 'powershell.exe', 'vms': 79.375} 
+
+{'username': None, 'pid': 14284, 'name': 'svchost.exe', 'vms': 5.8125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 14592, 'name': 'msedgewebview2.exe', 'vms': 39.65234375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 14660, 'name': 'msedgewebview2.exe', 'vms': 97.0625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 14736, 'name': 'msedgewebview2.exe', 'vms': 14.15234375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 14832, 'name': 'chrome.exe', 'vms': 696.234375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 14856, 'name': 'chrome.exe', 'vms': 53.0078125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 14872, 'name': 'backgroundTaskHost.exe', 'vms': 10.78515625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 14900, 'name': 'Code.exe', 'vms': 310.84375} 
+
+{'username': None, 'pid': 14968, 'name': 'svchost.exe', 'vms': 1.640625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 15040, 'name': 'ctfmon.exe', 'vms': 23.03515625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 15052, 'name': 'RuntimeBroker.exe', 'vms': 2.2421875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 15080, 'name': 'msedgewebview2.exe', 'vms': 2.30078125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 15412, 'name': 'svchost.exe', 'vms': 2.4375} 
+
+{'username': None, 'pid': 15456, 'name': 'Locator.exe', 'vms': 0.62890625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 15464, 'name': 'UserOOBEBroker.exe', 'vms': 1.92578125} 
+
+{'username': None, 'pid': 15628, 'name': 'svchost.exe', 'vms': 4.0234375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 15708, 'name': 'AdobeNotificationClient.exe', 'vms': 18.26171875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 15740, 'name': 'RuntimeBroker.exe', 'vms': 3.38671875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 15788, 'name': 'chrome.exe', 'vms': 58.48046875} 
+
+{'username': None, 'pid': 15840, 'name': 'SearchIndexer.exe', 'vms': 24.19921875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 15860, 'name': 'svchost.exe', 'vms': 3.3515625} 
+
+{'username': None, 'pid': 15916, 'name': 'NisSrv.exe', 'vms': 4.4453125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 15928, 'name': 'AcrobatNotificationClient.exe', 'vms': 15.79296875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 15984, 'name': 'WhatsApp.exe', 'vms': 195.5078125} 
+
+{'username': None, 'pid': 16068, 'name': 'svchost.exe', 'vms': 3.703125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 16084, 'name': 'python.exe', 'vms': 9.25} 
+
+{'username': None, 'pid': 16164, 'name': 'svchost.exe', 'vms': 2.1171875} 
+
+{'username': None, 'pid': 16980, 'name': 'svchost.exe', 'vms': 2.50390625} 
+
+{'username': None, 'pid': 17036, 'name': 'LenovoVantage-(VantageCoreAddin).exe', 'vms': 47.50390625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 17220, 'name': 'RuntimeBroker.exe', 'vms': 2.9453125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 17392, 'name': 'Code.exe', 'vms': 28.9140625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 17512, 'name': 'Code.exe', 'vms': 412.6015625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 17552, 'name': 'sourcery.exe', 'vms': 199.0} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 17592, 'name': 'Code.exe', 'vms': 112.70703125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 17784, 'name': 'TextInputHost.exe', 'vms': 170.0546875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 18008, 'name': 'chrome.exe', 'vms': 13.35546875} 
+
+{'username': None, 'pid': 18048, 'name': 'svchost.exe', 'vms': 7.37890625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 18288, 'name': 'RuntimeBroker.exe', 'vms': 9.609375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 18408, 'name': 'PhoneExperienceHost.exe', 'vms': 63.8125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 18568, 'name': 'CodeSetup-stable-dfaf44141ea9deb3b4096f7cd6d24e00c147a4b1.tmp', 'vms': 23.44140625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 18608, 'name': 'dllhost.exe', 'vms': 2.76953125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 18656, 'name': 'CodeSetup-stable-dfaf44141ea9deb3b4096f7cd6d24e00c147a4b1.exe', 'vms': 7.19921875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 18680, 'name': 'chrome.exe', 'vms': 33.046875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 18892, 'name': 'conhost.exe', 'vms': 1.21484375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 18956, 'name': 'sourcery.exe', 'vms': 200.05859375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 18964, 'name': 'Code.exe', 'vms': 116.93359375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 18972, 'name': 'conhost.exe', 'vms': 1.1484375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 19348, 'name': 'OpenConsole.exe', 'vms': 2.73828125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 19356, 'name': 'ShellHost.exe', 'vms': 18.171875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 19388, 'name': 'chrome.exe', 'vms': 55.5078125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 19476, 'name': 'chrome.exe', 'vms': 67.7421875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 19688, 'name': 'chrome.exe', 'vms': 48.421875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 19736, 'name': 'pet.exe', 'vms': 1.6015625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 19860, 'name': 'chrome.exe', 'vms': 124.01953125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 20252, 'name': 'chrome.exe', 'vms': 22.7421875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 20272, 'name': 'Code.exe', 'vms': 720.640625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 20492, 'name': 'Lenovo.Modern.ImController.PluginHost.Device.exe', 'vms': 24.1953125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 20908, 'name': 'backgroundTaskHost.exe', 'vms': 6.61328125} 
+
+{'username': None, 'pid': 21120, 'name': 'svchost.exe', 'vms': 8.05078125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 21372, 'name': 'MoNotificationUx.exe', 'vms': 2.4609375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 21472, 'name': 'RuntimeBroker.exe', 'vms': 1.8125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 21748, 'name': 'chrome.exe', 'vms': 7.5} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 22024, 'name': 'conhost.exe', 'vms': 1.3515625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 22292, 'name': 'Code.exe', 'vms': 56.18359375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 22704, 'name': 'Code.exe', 'vms': 25.76953125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 22980, 'name': 'AdobeCollabSync.exe', 'vms': 7.55078125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 23004, 'name': 'cmd.exe', 'vms': 2.68359375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 23024, 'name': 'AdobeCollabSync.exe', 'vms': 12.0} 
+
+{'username': None, 'pid': 23192, 'name': 'WmiPrvSE.exe', 'vms': 5.015625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 23664, 'name': 'dllhost.exe', 'vms': 2.7265625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 23800, 'name': 'Code.exe', 'vms': 282.8203125} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 23960, 'name': 'powershell.exe', 'vms': 67.0859375} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 24368, 'name': 'RuntimeBroker.exe', 'vms': 3.00390625} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 24628, 'name': 'sourcery.exe', 'vms': 9.3671875} 
+
+{'username': None, 'pid': 25484, 'name': 'svchost.exe', 'vms': 1.96875} 
+
+{'username': None, 'pid': 26268, 'name': 'svchost.exe', 'vms': 6.73046875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 26500, 'name': 'SDXHelper.exe', 'vms': 12.1171875} 
+
+{'username': 'PREMCHOUDHARY\\premc', 'pid': 26520, 'name': 'Code.exe', 'vms': 271.36328125} 
+

@@ -1,0 +1,5 @@
+in py everything is object
+function is also an object
+
+by default recursion limit is 1000 i.e u can create 1000 stack frames
+we can change recursion limit using sys.setrecursionlimit(2000) this is just a request 

@@ -1,0 +1,49 @@
+date 14-06-2025
+
+"Duplicate files delete project" 
+Automation script
+
+To compare any file
+we can't do compare of file on basis of
+data, name, extension
+
+so we use check_sum 
+to compare files 
+
+Algorithms in cryptograpgy
+1 SHA
+2 MD5
+
+when u do check_sum 
+check_sum is only related to data of file only
+it is not related to any metadata of the file
+check_sum is like dna in humans
+
+genereally we read any file we read it in text mode
+1 open("Demo.txt","r") read in text mode
+2 open("Demo.txt","rb") read in binary mode
+
+
+checksum algo says give me data in binary
+i will generate checksum of that data
+
+import hashlib # used to calculate checksum
+
+fobj = open(filename,"rb")
+rb == read in binary
+
+hobj = hashlib.md5()
+md5 is a algorithm
+
+hobj.hexdigest() this method will return the checksum of 32 digits of the data
+
+generally buffer size is of 1024 bytes == 1kB
+
+files have checksum
+directory don't have checksum
+
+we are reading file in rb so it can read any filei.e .pdf or .exe etc
+
+Dictionary
+keys = checksum
+values = filepath

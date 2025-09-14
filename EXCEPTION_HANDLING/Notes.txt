@@ -1,0 +1,31 @@
+
+shallow copy 
+deep copy
+
+
+# why u should not write exception except at start because if u
+#  write it first then it will catch all exceptions so we dont
+#  know which exception will come so we cant write any specif work 
+# to do that type of exception so we write specific except block 
+# to do any specfifc for for that kind of exception while u cant 
+# do in generic exception because u dont know which exception will 
+# come
+
+
+
+# def = procedural
+# lambda = functional
+# class = object oriented
+# scripting
+
+# catch is used in another library then they thought exception but 
+# they have to give class name exception so they decided to give 
+# except
+
+# global no u have to explicitly say that no is global other wise 
+# it will create a new no variable of local
+
+# there is no register , static storage class in python
+# and extern is like global
+
+there is no checked and unchecked exception in python

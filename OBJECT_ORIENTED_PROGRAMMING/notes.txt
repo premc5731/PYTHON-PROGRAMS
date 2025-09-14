@@ -1,0 +1,93 @@
+Date :- 24-02-2025
+virtual machine languages dont give address they give id i.e hashcode
+
+"__init__" it is like constructor
+*** constructor is used to create and initilalise the variables after memory is allocated
+*** constructor is also used to allocate resource
+*** resource means outsider entity of class i.e File, socket, DB connection
+*** constructor is not used to allocate memory 
+
+
+"__del__" it is like destructor
+*** destructor is used to deallocate resources before deallocating the memory
+*** destructor is not used to deallocate memory
+
+
+class Variables => outside of init it is like static  Variables
+instance variables => inside of init it is like instance variable
+
+inside python we can decelare only one __init__ method
+in python without assigning var we cant decelare var
+
+class methods can access only class var
+--------------------------------------------------------------------------------------
+Date :- 25-02-2025
+
+py supports automatic garbage collection
+py has a garbage collector thread (light weight process)
+this thread runs periodically
+
+
+garbage collection is of 2 types implicit(automatic) and explicit garbage collector
+explicit gc is better than implicit gc
+
+let us consider a example of oop
+
+conside a thali system restaurant
+it has a menu it is a class decleration which tells about characteristics and behaviours
+when go inside and sit on the table u initillay have a bowl of salt and lemon (class variable) these bowl are present before creation of object and these are common to all members of the table
+object means thali full of roti and rice , cuury which is a object of that class(menu which is outside of class)
+
+del Emp1 is a request to garbage collector so it is not mandatory that our request will be fullfiled or not it depends on gc
+
+py dont have direct keywords of access specifiers like public,private,protected but still u can get the concept of acces specifiers 
+
+public => var without anything before ex => salary
+protected => _var ex => _salary
+private => __var  ex => __salary
+
+public (0% abstraction)
+protected (0 to 100% abstraction)
+private (100% abstraction)
+
+py supports 3 types of inheritance
+1. single level
+2. multi level
+3. multiple
+
+super is simillarly as super in java
+super is for immediate parent
+self == this 
+
+in py you have to explicitly call the constructor of parent in 
+inheritance
+
+# init method of child class overide the init method of parent class
+# os we have to explicitly call the init method of parent i.e super().__init__(A)
+
+method overloading is not allowed in py because in another languages same functions are judged by data types of param and python dont have conceptof data types
+and if u change number of params then what happens internally that 
+the latest same name method override the previous same naame
+method (name scope)
+
+
+method overloading is present in python
+class Base:
+    def Display(self):
+        print("Inside Base Display")
+
+class Derived(Base):
+    def Display(self):
+        print("Inside Derived Display")
+
+the problem is that since derived is child class of base so 
+according to in heritance Display method is overwritten 
+so when u create obj of base it calls base's Display
+so when u create obj of Derived it calls Derived's Display
+
+
+
+
+
+
+

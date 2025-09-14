@@ -1,0 +1,13 @@
+ interpreter will convert the  unexecutable (by PVM) code  in to binary and it will give to orignal os
+
+ C:\Users\premc\Desktop\PY_ML_GENAI_MI\MULTIpython multi_2.py
+PID if parent process is :  13480
+PID if current process is :  144
+
+C:\Users\premc\Desktop\PY_ML_GENAI_MI\MULTIpython multi_2.py
+PID if parent process is :  13480
+PID if current process is :  23436
+
+C:\Users\premc\Desktop\PY_ML_GENAI_MI\MULTI>
+
+command prompt is our parent and if we close and again open this time we get new parent id  
